@@ -1,0 +1,49 @@
+/* Deal page specific styles */
+
+.deal-intro {
+  position: relative;
+  overflow: hidden;
+}
+.deal-seal {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--green);
+  color: rgba(255,255,255,.85);
+  font-size: 9px;
+  letter-spacing: 1.8px;
+  font-weight: 700;
+  padding: 20px 18px;
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  line-height: 1;
+}
+.deal-seal strong {
+  font-size: 28px;
+  font-family: "Manrope", sans-serif;
+  color: #fff;
+  letter-spacing: -1px;
+}
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 32px 0 44px;
+}
+.benefit-card {
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.benefit-card svg { color: var(--green); }
+.benefit-card h3 { font-size: 14px; letter-spacing: -.3px; }
+.benefit-card p { font-size: 12px; color: var(--muted); line-height: 1.7; }
